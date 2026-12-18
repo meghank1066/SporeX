@@ -48,7 +48,7 @@ class ResultActivity : ComponentActivity() {
                     Box(
                         modifier = Modifier
                             .fillMaxSize()
-                            .background(Color(0xFF06A546)) // 🟢 BIG SPOREX GREEN BACKGROUND
+                            .background(Color(0xFF0A6EBD)) // 🟢 BIG SPOREX BLUE BACKGROUND
                             .padding(bottom = padding.calculateBottomPadding())
                     ) {
                         Column(modifier = Modifier.fillMaxSize()) {
@@ -132,7 +132,7 @@ class ResultActivity : ComponentActivity() {
                         if (mouldDetected)
                             Color(0xFFD32F2F) // 🔴 RED
                         else
-                            Color(0xFFE8F5E9),
+                            Color(0xFFE3F0FC),
                         RoundedCornerShape(10.dp)
                     )
                     .padding(horizontal = 12.dp, vertical = 8.dp)

@@ -107,7 +107,7 @@ fun LoginScreen() {
                 title = {
                     Text(
                         "Login",
-                        color = Color(0xFF06A546)
+                        color = Color(0xFF0A6EBD)
                     )
                 },
                 navigationIcon = {
@@ -115,7 +115,7 @@ fun LoginScreen() {
                         Icon(
                             imageVector = Icons.Default.ArrowBack,
                             contentDescription = "Back",
-                            tint = Color(0xFF06A546)
+                            tint = Color(0xFF0A6EBD)
                         )
                     }
                 }
@@ -144,7 +144,7 @@ fun LoginScreen() {
                 "Welcome Back",
                 fontSize = 28.sp,
                 fontWeight = FontWeight.Bold,
-                color = Color(0xFF040F0F),
+                color = Color(0xFF040B14),
                 modifier = Modifier.padding(bottom = 24.dp)
             )
 
@@ -185,7 +185,7 @@ fun LoginScreen() {
                     .height(50.dp),
                 enabled = !isLoading,
                 colors = ButtonDefaults.buttonColors(
-                    containerColor = Color(0xFF06A546),
+                    containerColor = Color(0xFF0A6EBD),
                     contentColor = Color.White
                 )
             ) {
@@ -203,7 +203,7 @@ fun LoginScreen() {
             Text(
                 text = "Don't have an account? Sign up",
                 fontSize = 16.sp,
-                color = Color(0xFF06A546),
+                color = Color(0xFF0A6EBD),
                 textAlign = TextAlign.Center,
                 modifier = Modifier.clickable {
                     context.startActivity(

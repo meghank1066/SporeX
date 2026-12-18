@@ -66,7 +66,7 @@ fun RegisterScreen() {
                 title = {
                     Text(
                         "Register",
-                        color = Color(0xFF06A546)
+                        color = Color(0xFF0A6EBD)
                     )
                 },
                 navigationIcon = {
@@ -74,7 +74,7 @@ fun RegisterScreen() {
                         Icon(
                             imageVector = Icons.Default.ArrowBack,
                             contentDescription = "Back",
-                            tint = Color(0xFF06A546)
+                            tint = Color(0xFF0A6EBD)
                         )
                     }
                 }
@@ -103,7 +103,7 @@ fun RegisterScreen() {
                 text = "Create Account",
                 fontSize = 28.sp,
                 fontWeight = FontWeight.Bold,
-                color = Color(0xFF040F0F), // sporex_black
+                color = Color(0xFF040B14), // sporex_black
                 modifier = Modifier.padding(bottom = 24.dp)
             )
 
@@ -195,7 +195,7 @@ fun RegisterScreen() {
                     .fillMaxWidth()
                     .height(50.dp),
                 colors = ButtonDefaults.buttonColors(
-                    containerColor = Color(0xFF06A546), // sporex_green
+                    containerColor = Color(0xFF0A6EBD), // sporex_green
                     contentColor = Color.White
                 )
             ) {
@@ -207,7 +207,7 @@ fun RegisterScreen() {
             Text(
                 text = "Already have an account? Login",
                 fontSize = 16.sp,
-                color = Color(0xFF06A546), // clickable green
+                color = Color(0xFF0A6EBD), // clickable blue
                 textAlign = TextAlign.Center,
                 modifier = Modifier.clickable {
                     context.startActivity(

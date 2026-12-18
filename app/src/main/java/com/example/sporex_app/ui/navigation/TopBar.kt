@@ -60,7 +60,7 @@ fun TopBar() {
                     text = "SPOREX",
                     fontFamily = TopBarFont,
                     fontSize = 32.sp,
-                    color = MaterialTheme.colorScheme.primary // GREEN
+                    color = MaterialTheme.colorScheme.primary // BLUE
                 )
 
                 Icon(
@@ -71,7 +71,7 @@ fun TopBar() {
                         .clickable {
                             context.startActivity(Intent(context, NotificationsActivity::class.java))
                         },
-                    tint = MaterialTheme.colorScheme.primary // GREEN
+                    tint = MaterialTheme.colorScheme.primary // BLUE
                 )
             }
         }

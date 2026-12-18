@@ -241,7 +241,7 @@ private fun PreviousCaseCard(
             Box(
                 modifier = Modifier
                     .size(48.dp)
-                    .background(Color(0xFF06A546), CircleShape),
+                    .background(Color(0xFF0A6EBD), CircleShape),
                 contentAlignment = Alignment.Center
             ) {
                 Icon(

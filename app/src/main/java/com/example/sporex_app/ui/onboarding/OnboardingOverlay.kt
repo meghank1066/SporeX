@@ -46,7 +46,7 @@ fun OnboardingOverlay(
                 .padding(24.dp),
             shape = RoundedCornerShape(24.dp),
             colors = CardDefaults.cardColors(
-                containerColor = Color(0xFF06A546) // SPOREX GREEN
+                containerColor = Color(0xFF0A6EBD) // SPOREX BLUE
             ),
             elevation = CardDefaults.cardElevation(defaultElevation = 12.dp)
         ) {
@@ -92,7 +92,7 @@ fun OnboardingOverlay(
                         onClick = onNext,
                         colors = ButtonDefaults.buttonColors(
                             containerColor = Color.White,
-                            contentColor = Color(0xFF06A546)
+                            contentColor = Color(0xFF0A6EBD)
                         ),
                         shape = RoundedCornerShape(12.dp)
                     ) {
